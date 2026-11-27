@@ -31,5 +31,11 @@ Okay brah
 <img width="468" height="424" alt="image" src="https://github.com/user-attachments/assets/30fbdcac-9557-42ab-a32d-546eabeb9467" />
 My skin for comparison
 
+Lmao they hid me
+<img width="358" height="162" alt="image" src="https://github.com/user-attachments/assets/f6c86144-066a-4892-84db-1dd7c2b618f3" />
+<img width="293" height="150" alt="image" src="https://github.com/user-attachments/assets/8135e942-5e22-4afc-921c-f797d2dc2a00" />
+Their friends ? ALTHOUGH I AM UNSURE if they're aware that their friend most likely copied me, i didn't reach out to them nor do I wanna im ssooi tired
+
+Also Ik 2 of the people's gits so I am keeping this on till this like gets explained or something, reach out on my ata
 
 
