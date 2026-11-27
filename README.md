@@ -1,1 +1,35 @@
-heavy wip lemme figure it our later
+<p align="center"><img width="2048" height="330" alt="image" src="https://github.com/user-attachments/assets/9a97275d-901f-4cb4-85d4-51121436d099" /></p>
+
+<p align="center"><img width="2048" height="226" alt="image" src="https://github.com/user-attachments/assets/a352a2b7-fb79-4f9a-ae36-b865da2521f6" />
+</p>
+
+<h1 align="center">౿ㅤㅤ rᥱd / mᥲr / ᥣᥲxιᥱㅤㅤ ಄</h1>
+<h3 align="center">⟢ㅤㅤ thᥱყ / thᥱm ,ㅤᥒoᥒ - bιᥒᥲrყㅤㅤ Ꮺ</h3>
+
+<p align="center"><img width="2048" height="171" alt="image" src="https://github.com/user-attachments/assets/5fd7f0e5-99a5-4384-9743-37ec8c8c4be1" /></p>
+
+<h1 align="center">౿ㅤㅤ ყυmᥱshιρㅤᥲᥣtㅤㅤ ಄</h1>
+<h2 align="center">⟢ㅤㅤ rᥱd / thᥱ sᥴιᥱᥒtιstㅤ[ rᥲιᥒbowㅤfrιᥱᥒds ]ㅤsoft / ᥴᥲᥒdყshᥲrιᥒgㅤყυmᥱㅤㅤ Ꮺ</h2>
+<h3 align="center">౿ㅤㅤ doυbᥣᥱsㅤιwvᥱᥴㅤorㅤdᥒι .ㅤιㅤshᥲrᥱㅤwιthㅤρᥱoρᥣᥱㅤι ' mㅤᥴomfortᥲbᥣᥱㅤwιthㅤㅤ ಄</h3>
+
+<h4 align="center"><img width="2048" height="201" alt="image" src="https://github.com/user-attachments/assets/5a67eb75-24b9-4bc0-b498-e266096a13c4" /></h4>
+
+<h3 align="center">⟢ㅤㅤ rᥲιᥒbowㅤfrιᥱᥒdsㅤfᥲᥒdomㅤιᥒt & ᥴ x hㅤᥱᥒᥴoυrᥲgᥱd ᵎᵎㅤㅤ Ꮺ</h3>
+<h3 align="center">౿ㅤㅤ rᥱd x tᥱᥴhᥒιᥴιᥲᥒ / ρυrρᥣᥱ / trᥱᥒtoᥒㅤdᥒι ,ㅤwιᥣᥣㅤbᥱㅤbᥣoᥴkᥱd .ㅤㅤ ಄</h3>|
+
+<h4 align="center"><img width="1588" height="147" alt="image" src="https://github.com/user-attachments/assets/24f93407-a699-4775-9ca6-42987739d100" />
+</h4>
+<h4 align="center"><img width="2048" height="330" alt="image" src="https://github.com/user-attachments/assets/eff8e0d9-3c01-4a10-9883-069f9fb6cb77" />
+</h4>
+
+Gets copied once* Laxie : boy i hope that doesn ' t happen again ! 
+Subtle foreshadowing
+
+<img width="435" height="698" alt="image" src="https://github.com/user-attachments/assets/9864e41c-a15e-4bdf-a1fa-214cfb531ebb" />
+Okay brah
+
+<img width="468" height="424" alt="image" src="https://github.com/user-attachments/assets/30fbdcac-9557-42ab-a32d-546eabeb9467" />
+My skin for comparison
+
+
+
