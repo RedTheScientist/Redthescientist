@@ -50,22 +50,12 @@
 
 <h4 align="center"><img width="1080" height="11" alt="image" src="https://github.com/user-attachments/assets/d4c06247-c81a-4c36-ba28-13e3db59c7a9" /></h4>
 
-Gets copied once* Laxie : boy i hope that doesn ' t happen again ! 
-Subtle foreshadowing
+Yo an update
 
-<img width="435" height="698" alt="image" src="https://github.com/user-attachments/assets/9864e41c-a15e-4bdf-a1fa-214cfb531ebb" />
-Okay brah
+I actually recieved an apology from the person on pt , they seem genuinely sorry so
 
-<img width="468" height="424" alt="image" src="https://github.com/user-attachments/assets/30fbdcac-9557-42ab-a32d-546eabeb9467" />
-My skin for comparison
+BY THE TIME I SAW IT I DISCONNECTED DUDE IF YOU SEE THIS PLS WHISPER ME / REACH OUT ON ATA SO I CAN LIKE , confirm or / and say something more
 
-Lmao they hid me
-<img width="358" height="162" alt="image" src="https://github.com/user-attachments/assets/f6c86144-066a-4892-84db-1dd7c2b618f3" />
-<img width="293" height="150" alt="image" src="https://github.com/user-attachments/assets/8135e942-5e22-4afc-921c-f797d2dc2a00" />
-Their friends ? ALTHOUGH I AM UNSURE if they're aware that their friend most likely copied me, i didn't reach out to them nor do I wanna im ssooi tired
-
-Also Ik 2 of the people's gits so I am keeping this on till this like gets explained or something, reach out on my ata
-
-I remade my skins too so 1 less thing to worry abt
+although I js might not int more and recommment you not to because I heard you're in my dni on ships ( you can int freely if that ' s not true though ) BUT that has nothing to do with what I was writing about so it's a-okay ! Apreciate you
 
 
