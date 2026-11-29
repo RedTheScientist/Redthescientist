@@ -50,12 +50,5 @@
 
 <h4 align="center"><img width="1080" height="11" alt="image" src="https://github.com/user-attachments/assets/d4c06247-c81a-4c36-ba28-13e3db59c7a9" /></h4>
 
-Yo an update
-
-I actually recieved an apology from the person on pt , they seem genuinely sorry so
-
-BY THE TIME I SAW IT I DISCONNECTED DUDE IF YOU SEE THIS PLS WHISPER ME / REACH OUT ON ATA SO I CAN LIKE , confirm or / and say something more
-
-although I js might not int more and recommment you not to because I heard you're in my dni on ships ( you can int freely if that ' s not true though ) BUT that has nothing to do with what I was writing about so it's a-okay ! Apreciate you
-
+Everythings ok now ok tyy
 
